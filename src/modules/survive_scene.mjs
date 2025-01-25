@@ -81,7 +81,7 @@ export default class SurvivalScene extends Phaser.Scene {
             this.hexLamp,
             this.lampDialog,
             this.useButton,
-            // this.discardButton
+            this.discardButton
         ];
 
         // ---------------------------
@@ -196,10 +196,27 @@ export default class SurvivalScene extends Phaser.Scene {
         };
 
         // Stub callbacks
-        this.usePepperSpray = () => console.log('usePepperSpray() triggered');
-        this.hideInCloset = () => console.log('hideInCloset() triggered');
-        this.useLamp = () => console.log('useLamp() triggered');
-        this.noMoreChoices = () => console.log('noMoreChoices() triggered');
+        this.usePepperSpray = () => slideTransition(this, 'PepperSprayFailureScene', {
+            direction: 'down',
+            duration: 400
+        });
+
+        this.hideInCloset = () => slideTransition(this, 'ClosetFailureScene', {
+            direction: 'down',
+            duration: 400
+        });
+
+        this.useLamp = () => slideTransition(this, 'LampFailureScene', {
+            direction: 'down',
+            duration: 400
+        });
+
+        // assume running out of choices = running out of time
+        this.noMoreChoices = () => slideTransition(this, 'FailureScene', {
+            direction: 'right',
+            duration: 400
+        });
+
 
         // ---------------------------
         // 4. EVENT: Page Load
@@ -341,10 +358,7 @@ export default class SurvivalScene extends Phaser.Scene {
             this.stopCountdown();
             this.usePepperSpray();
         });
-        slideTransition(this, 'PepperSprayFailureScene', {
-            direction: 'down',
-            duration: 400
-        });
+
     }
 
     onDiscardPepperSpray() {
@@ -418,10 +432,6 @@ export default class SurvivalScene extends Phaser.Scene {
             this.stopCountdown();
             this.hideInCloset();
         });
-        slideTransition(this, 'ClosetFailureScene', {
-            direction: 'down',
-            duration: 400
-        });
     }
 
     onDiscardCloset() {
@@ -466,8 +476,8 @@ export default class SurvivalScene extends Phaser.Scene {
         this.lamp.setTint(0xffff00);
 
         // New positions + scale for use/discard
-        this.useButton.setPosition(1100, 888).setScale(0.80);
-        // this.discardButton.setPosition(1223, 888).setScale(0.80);
+        this.useButton.setPosition(925, 900).setScale(0.80);
+        this.discardButton.setPosition(1200, 900).setScale(0.80);
 
         this.scaleInGroup(this.lampGroup, 250);
         this.initLampButtonEvents();
@@ -490,11 +500,6 @@ export default class SurvivalScene extends Phaser.Scene {
             this.stopCountdown();
             this.useLamp();
         });
-        
-        slideTransition(this, 'LampFailureScene', {
-            direction: 'right',
-            duration: 400
-        });
     }
 
     onDiscardLamp() {
@@ -505,11 +510,6 @@ export default class SurvivalScene extends Phaser.Scene {
             this.scaleOutGroup(this.lampGroup, 100);
             this.stopCountdown();
             this.noMoreChoices();
-        });
-
-        slideTransition(this, 'LampFailureScene', {
-            direction: 'right',
-            duration: 400
         });
     }
 }
