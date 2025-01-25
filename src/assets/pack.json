@@ -1,0 +1,190 @@
+{
+  "preload": {
+    "files": [
+      {
+        "type": "image",
+        "key": "lamp_background",
+        "url": "assets/designed_assets/ending_screen_lamp.png"
+      },
+      {
+        "type": "image",
+        "key": "fail_lamp_dialog",
+        "url": "assets/michelle_assets/UI/Shot06-BedsideLamp.png"
+      },
+      {
+        "type": "image",
+        "key": "pepper_spray_background",
+        "url": "assets/designed_assets/ending_screen_pepper_spray.png"
+      },
+      {
+        "type": "image",
+        "key": "fail_pepper_spray_dialog",
+        "url": "assets/michelle_assets/UI/Shot06_PepperSpray.png"
+      },
+      {
+        "type": "image",
+        "key": "closet_background",
+        "url": "assets/designed_assets/ending_screen_closet.png"
+      },
+      {
+        "type": "image",
+        "key": "fail_closet_dialog",
+        "url": "assets/michelle_assets/UI/Shot06_HidingInCloset.png"
+      },
+      {
+        "type": "image",
+        "key": "meeya_logo",
+        "url": "assets/designed_assets/meeya_logo.png"
+      },
+      {
+        "type": "image",
+        "key": "routine_background",
+        "url": "assets/designed_assets/scene_2_background.png"
+      },
+      {
+        "type": "image",
+        "key": "intruder_background",
+        "url": "assets/designed_assets/scene_4_background.png"
+      },
+      {
+        "type": "image",
+        "key": "house_background",
+        "url": "assets/designed_assets/scene_1_background.png"
+      },
+      {
+        "type": "image",
+        "key": "lamp_tooltip",
+        "url": "assets/designed_assets/tooltip_lamp.png"
+      },
+      {
+        "type": "image",
+        "key": "closet_tooltip",
+        "url": "assets/designed_assets/tooltip_closet.png"
+      },
+      {
+        "type": "image",
+        "key": "noise_background",
+        "url": "assets/designed_assets/scene_3.png"
+      },
+      {
+        "type": "image",
+        "key": "drawer_tooltip",
+        "url": "assets/designed_assets/tooltip_drawer.png"
+      },
+      {
+        "type": "image",
+        "key": "bedroom_background",
+        "url": "assets/michelle_assets/Stills/Shot05-Bedroom.png"
+      },
+      {
+        "type": "image",
+        "key": "shot_01_chat",
+        "url": "assets/michelle_assets/UI/shot_01.png"
+      },
+      {
+        "type": "image",
+        "key": "shot_02_chat",
+        "url": "assets/michelle_assets/UI/shot_02.png"
+      },
+      {
+        "type": "image",
+        "key": "shot_03_chat",
+        "url": "assets/michelle_assets/UI/shot_03.png"
+      },
+      {
+        "type": "image",
+        "key": "shot_04_chat",
+        "url": "assets/michelle_assets/UI/shot_04.png"
+      },
+      {
+        "type": "image",
+        "key": "hex_pepper_spray",
+        "url": "assets/michelle_assets/UI/HEX_PepperSpray.png"
+      },
+      {
+        "type": "image",
+        "key": "discard_button",
+        "url": "assets/michelle_assets/UI/discard.png"
+      },
+      {
+        "type": "image",
+        "key": "closet_dialog",
+        "url": "assets/michelle_assets/UI/Shot05-TheCloset.png"
+      },
+      {
+        "type": "image",
+        "key": "use_button",
+        "url": "assets/michelle_assets/UI/use.png"
+      },
+      {
+        "type": "image",
+        "key": "can_you_survive_banner",
+        "url": "assets/michelle_assets/UI/shot05-CanYouSurvive.png"
+      },
+      {
+        "type": "image",
+        "key": "hex_closet",
+        "url": "assets/michelle_assets/UI/HEX_InTheCloset.png"
+      },
+      {
+        "type": "image",
+        "key": "hex_lamp",
+        "url": "assets/michelle_assets/UI/HEX_BedsideLamp.png"
+      },
+      {
+        "type": "image",
+        "key": "lamp_dialog",
+        "url": "assets/michelle_assets/UI/Shot05-BedsideLamp.png"
+      },
+      {
+        "type": "image",
+        "key": "pepper_spray_dialog",
+        "url": "assets/michelle_assets/UI/Shot05-PepperSpray.png"
+      },
+      {
+        "type": "image",
+        "key": "banner_fail",
+        "url": "assets/michelle_assets/BedroomTappables_FailBanner/Fail_Banner/banner_Fail_Mockup.png"
+      },
+      {
+        "type": "image",
+        "key": "playnow_button",
+        "url": "assets/michelle_assets/UI/PLAYNOW_button.png"
+      },
+      {
+        "type": "image",
+        "key": "failure_background",
+        "url": "assets/designed_assets/failure_screen.png"
+      },
+      {
+        "type": "image",
+        "key": "drawer",
+        "url": "assets/michelle_assets/BedroomTappables/nightstandDrawer.png"
+      },
+      {
+        "type": "image",
+        "key": "nightstand_tappable",
+        "url": "assets/michelle_assets/BedroomTappables/nightstand.png"
+      },
+      {
+        "type": "image",
+        "key": "closet_door_tappable",
+        "url": "assets/michelle_assets/BedroomTappables/closetDoor.png"
+      },
+      {
+        "type": "image",
+        "key": "lamp_tappable",
+        "url": "assets/michelle_assets/BedroomTappables/bedsideLamp.png"
+      }
+    ]
+  },
+  "game": {
+    "files": [
+      {
+        "type": "audio",
+        "key": "hidden_object_sound_track_30",
+        "url": "assets/michelle_assets/HiddenObjectSoundtrack_30.mp3"
+      }
+    ]
+  }
+}
