@@ -73,23 +73,8 @@
       },
       {
         "type": "image",
-        "key": "shot06_throwthelamp",
-        "url": "assets/michelle_assets/Stills/Shot06-ThrowTheLamp.png"
-      },
-      {
-        "type": "image",
-        "key": "shot06_closet_placeholder",
-        "url": "assets/michelle_assets/Stills/Shot06-Closet-placeholder.png"
-      },
-      {
-        "type": "image",
         "key": "bedroom_background",
         "url": "assets/michelle_assets/Stills/Shot05-Bedroom.png"
-      },
-      {
-        "type": "image",
-        "key": "shot07_failscene02_final_use",
-        "url": "assets/michelle_assets/Stills/Shot07_FailScene02_FINAL-use.png"
       },
       {
         "type": "image",
@@ -120,11 +105,6 @@
         "type": "image",
         "key": "discard_button",
         "url": "assets/michelle_assets/UI/discard.png"
-      },
-      {
-        "type": "image",
-        "key": "you_failed",
-        "url": "assets/michelle_assets/UI/YOU_FAILED!.png"
       },
       {
         "type": "image",
@@ -163,12 +143,7 @@
       },
       {
         "type": "image",
-        "key": "you_failed",
-        "url": "assets/michelle_assets/BedroomTappables_FailBanner/Fail_Banner/YOU_FAILED!.png"
-      },
-      {
-        "type": "image",
-        "key": "banner_fail_mockup",
+        "key": "banner_fail",
         "url": "assets/michelle_assets/BedroomTappables_FailBanner/Fail_Banner/banner_Fail_Mockup.png"
       },
       {
@@ -183,33 +158,23 @@
       },
       {
         "type": "image",
-        "key": "banner_fail",
-        "url": "assets/michelle_assets/BedroomTappables_FailBanner/Fail_Banner/banner_Fail.png"
-      },
-      {
-        "type": "image",
         "key": "drawer",
-        "url": "assets/michelle_assets/BedroomTappables_FailBanner/BedroomTappables/nightstandDrawer.png"
+        "url": "assets/michelle_assets/BedroomTappables/nightstandDrawer.png"
       },
       {
         "type": "image",
         "key": "nightstand_tappable",
-        "url": "assets/michelle_assets/BedroomTappables_FailBanner/BedroomTappables/nightstand.png"
+        "url": "assets/michelle_assets/BedroomTappables/nightstand.png"
       },
       {
         "type": "image",
         "key": "closet_door_tappable",
-        "url": "assets/michelle_assets/BedroomTappables_FailBanner/BedroomTappables/closetDoor.png"
+        "url": "assets/michelle_assets/BedroomTappables/closetDoor.png"
       },
       {
         "type": "image",
         "key": "lamp_tappable",
         "url": "assets/michelle_assets/BedroomTappables/bedsideLamp.png"
-      },
-      {
-        "type": "image",
-        "key": "closetdoor",
-        "url": "assets/michelle_assets/BedroomTappables/closetDoor.png"
       }
     ]
   },
@@ -218,7 +183,7 @@
       {
         "type": "audio",
         "key": "hidden_object_sound_track_30",
-        "url": "assets/michelle_assets/HiddenObjectSoundtrack_30.wav"
+        "url": "assets/michelle_assets/HiddenObjectSoundtrack_30.mp3"
       }
     ]
   }

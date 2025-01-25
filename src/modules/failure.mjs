@@ -21,7 +21,7 @@ export default class FailureScene extends Phaser.Scene {
         this.failureBackground.setRotation(Phaser.Math.DegToRad(3));
 
         // --- BANNER (0 -> 1.1 -> 1) ---
-        this.bannerFail = this.add.image(1000, 670, 'banner_fail_mockup');
+        this.bannerFail = this.add.image(1000, 670, 'banner_fail');
         this.bannerFail.setScale(0);
 
         // Tween 1: Scale from 0 to 1.1 after 500ms, then onComplete scale down to 1

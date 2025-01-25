@@ -6,11 +6,6 @@ export default class PreloaderScene extends Phaser.Scene {
     }
 
     preload() {
-        // --- 1) Load the logo image first ---
-        // If you want the logo to show during loading, load it here.
-        // Make sure 'assets/logo.png' (path) is correct.
-        this.load.image('logo', 'assets/designed_assets/meeya_logo.png');
-
         // --- 2) Basic loading bar setup ---
         const { width, height } = this.sys.game.canvas;
         const barWidth = 600;
@@ -30,15 +25,14 @@ export default class PreloaderScene extends Phaser.Scene {
             fill: '#000000'
         }).setOrigin(0.5);
 
-        // --- 3) Listen for when the logo itself finishes loading, then display it ---
-        this.load.once('filecomplete-image-logo', () => {
-            // Add the logo just above the loading bar, for example
-            const logo = this.add.image(width / 2, barY - 150, 'logo');
-            logo.setScale(0.2);
-            logo.setOrigin(0.5);
-        });
+        // --- Additional text (removing the logo) ---
+        // This text replaces where the logo would normally appear
+        const engineText = this.add.text(width / 2, barY - 150, 'Meeya Playable Engine v0.0.1', {
+            fontSize: '24px',
+            fill: '#000000'
+        }).setOrigin(0.5);
 
-        // --- Listen for overall load progress ---
+        // Listen for overall load progress
         this.load.on('progress', (value) => {
             progressBar.width = barWidth * value;
         });
@@ -48,15 +42,18 @@ export default class PreloaderScene extends Phaser.Scene {
             progressBox.destroy();
             progressBar.destroy();
             loadingText.destroy();
+            // We can optionally keep or destroy engineText if you want
+            // engineText.destroy();
         });
 
-        // --- 4) Load the rest of your game assets ---
+        // --- Load the rest of your game assets ---
+        // Make sure you have a pack.json or the relevant assets to load here
         this.load.pack('game', 'assets/pack.json', 'game');
     }
 
     create() {
         // Transition to your main scene (or whichever scene comes next)
         console.log('Preloader complete! Ready to start the main scene.');
-        this.scene.start('ClosetFailureScene');
+        this.scene.start('HouseScene');
     }
 }
